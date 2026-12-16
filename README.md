@@ -17,3 +17,5 @@ Studio distinguishes missing configuration, missing referenced files, and invali
 ## Run outside Studio
 
 Use Python 3.12, install requirements, configure your model through environment variables, and run `python agent.py`. The service listens on `0.0.0.0:${PORT:-8000}`. The dependencies match the E97 sandbox used in this validation; retain your deployment's supported versions when adapting it.
+
+测试
